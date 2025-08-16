@@ -1,0 +1,1 @@
+{"uuid":"6c61c12d-6ea5-4227-94d3-a81b6d4346be","name":"tests.AdminTest","children":["4af4b98d-23d2-4f16-ad33-83ef69bc672b"],"befores":[{"name":"setup","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1755326523949,"stop":1755326525743}],"afters":[],"start":1755326523907,"stop":1755326543236}
